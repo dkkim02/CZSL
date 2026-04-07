@@ -136,3 +136,6 @@ checkpoint/
 logs/
 *.pt
 *.pth
+
+*.json
+*.pdf
